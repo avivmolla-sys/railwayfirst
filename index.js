@@ -32,6 +32,10 @@ app.post('/api/tasks', (req, res) => {
   res.status(201).json(task)
 })
 
+app.get('/api/api/aviv', (req, res) => {
+  res.json({message:'Hello Aviv'})
+})
+
 app.delete('/api/tasks/:id', (req, res) => {
   tasks = tasks.filter(t => t.id !== Number(req.params.id))
   res.json({ message: 'Task deleted' })
